@@ -164,10 +164,11 @@ def write_downloads(tables, allsites):
         src_p = os.path.join(os.path.dirname(tables), doc)
         if os.path.exists(src_p):
             text = open(src_p, encoding="utf-8").read()
-            dst = os.path.join(DOWNLOADS, doc)
+            doc_out = doc[:-3] + ".txt"
+            dst = os.path.join(DOWNLOADS, doc_out)
             with open(dst, "w", encoding="utf-8", newline="\n") as fh:
                 fh.write(text)
-            out.append(dict(name=doc, bytes=os.path.getsize(dst), sha256=sha256(dst), rows=None, licence="CC0", description="Description of the tables and of the licences that occur." if doc.startswith("LICENCE") else "Columns of every table."))
+            out.append(dict(name=doc_out, bytes=os.path.getsize(dst), sha256=sha256(dst), rows=None, licence="CC0", description="Description of the tables and of the licences that occur." if doc.startswith("LICENCE") else "Columns of every table."))
     for o in out:
         if o["bytes"] > MAX_BYTES:
             raise SystemExit(f"{o['name']} is larger than 50 MB")

@@ -40,7 +40,7 @@
   "description": "Share of records of each source whose stated position is correct, fixable or wrong."
  },
  {
-  "name": "LICENCE_NOTICE.md",
+  "name": "LICENCE_NOTICE.txt",
   "bytes": 944,
   "sha256": "acefd2c4f00cc95e9a5c1744aa1b90b9cb4c7490c4028ff3fb9facc66f2749dc",
   "rows": null,
@@ -48,7 +48,7 @@
   "description": "Description of the tables and of the licences that occur."
  },
  {
-  "name": "DATA_DICTIONARY.md",
+  "name": "DATA_DICTIONARY.txt",
   "bytes": 8705,
   "sha256": "70e659a8bf90b2a4d66c27cd178ce6047ff534a832c5ff21eb7cfaa305dea2c9",
   "rows": null,

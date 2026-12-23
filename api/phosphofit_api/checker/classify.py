@@ -1,4 +1,4 @@
-"""NOT PREREGISTERED: OSF registration pending. Protocol frozen locally, version/SHA-256 in docs/FREEZE_2026-12-09.md.
+"""NOT PREREGISTERED: OSF registration pending. Protocol frozen locally, version and SHA-256 are in the authors' freeze record.
 
 Position check of site records against a reference set of protein sequences. Offline, standard library only.
 
