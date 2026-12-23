@@ -1,0 +1,5 @@
+.venv
+tests
+scripts
+data/*.tmp
+__pycache__

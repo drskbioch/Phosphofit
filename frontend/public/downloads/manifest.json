@@ -1,0 +1,58 @@
+[
+ {
+  "name": "sites_four_species.csv.gz",
+  "bytes": 1471969,
+  "sha256": "3ae5d94a6290662165d3dab2f8baaaf55ae332b50abb0031c4df629a9b863cfd",
+  "rows": 119250,
+  "licence": "CC0, CC BY, CC BY 4.0 (per row)",
+  "description": "Phosphosites of S. cerevisiae, T. gondii, O. sativa and P. falciparum with tiers, position check and source licence per row."
+ },
+ {
+  "name": "human_sites.csv.gz",
+  "bytes": 2910374,
+  "sha256": "764cc814408687e25b5353afd9f9632c02b27a6327a63f556299f8fda5be8ac8",
+  "rows": 247233,
+  "licence": "CC0",
+  "description": "Human phosphosites from 63 PRIDE data sets with localisation probability, first public date and position check."
+ },
+ {
+  "name": "human_datasets.csv.gz",
+  "bytes": 734,
+  "sha256": "76277fddaff87fa64b7f99d9b40cc34a2429149401d3e056050964340927a5e7",
+  "rows": 63,
+  "licence": "CC0",
+  "description": "The 63 human data sets with the search and enrichment information used to select them."
+ },
+ {
+  "name": "sources.csv.gz",
+  "bytes": 17228,
+  "sha256": "55e87bdac1286eca8e9715aba9ac1c1445e74e5f570bee0486d9822b1ba51324",
+  "rows": 234,
+  "licence": "CC0, CC BY 4.0, MIT, CC BY (per row)",
+  "description": "Every input file group with licence, version, URL and SHA-256 (local file paths omitted)."
+ },
+ {
+  "name": "position_integrity.csv.gz",
+  "bytes": 1075,
+  "sha256": "5ff6fdbcacb2a2f2b80a464ab27cb3502c35af8ec7a310f1528ea8028019d85c",
+  "rows": 73,
+  "licence": "CC0",
+  "description": "Share of records of each source whose stated position is correct, fixable or wrong."
+ },
+ {
+  "name": "LICENCE_NOTICE.md",
+  "bytes": 944,
+  "sha256": "acefd2c4f00cc95e9a5c1744aa1b90b9cb4c7490c4028ff3fb9facc66f2749dc",
+  "rows": null,
+  "licence": "CC0",
+  "description": "Description of the tables and of the licences that occur."
+ },
+ {
+  "name": "DATA_DICTIONARY.md",
+  "bytes": 8705,
+  "sha256": "70e659a8bf90b2a4d66c27cd178ce6047ff534a832c5ff21eb7cfaa305dea2c9",
+  "rows": null,
+  "licence": "CC0",
+  "description": "Columns of every table."
+ }
+]

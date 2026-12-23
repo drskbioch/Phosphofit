@@ -1,0 +1,945 @@
+{
+ "sites_by_species_tier": {
+  "source": "sites table of this release",
+  "rows": [
+   {
+    "species": "Oryza sativa",
+    "tier": "Bronze",
+    "sites": 6791
+   },
+   {
+    "species": "Oryza sativa",
+    "tier": "Gold",
+    "sites": 2046
+   },
+   {
+    "species": "Oryza sativa",
+    "tier": "Silver",
+    "sites": 4128
+   },
+   {
+    "species": "Oryza sativa",
+    "tier": "untiered",
+    "sites": 11
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "tier": "Bronze",
+    "sites": 9143
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "tier": "Gold",
+    "sites": 8710
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "tier": "Silver",
+    "sites": 7721
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "tier": "untiered",
+    "sites": 3
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "tier": "Bronze",
+    "sites": 24493
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "tier": "Gold",
+    "sites": 22311
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "tier": "Silver",
+    "sites": 9890
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "tier": "Bronze",
+    "sites": 8452
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "tier": "Gold",
+    "sites": 7916
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "tier": "Silver",
+    "sites": 7635
+   }
+  ]
+ },
+ "sites_by_species": {
+  "source": "sites table of this release",
+  "rows": [
+   {
+    "species": "Homo sapiens",
+    "sites": 247233,
+    "proteins": 28858
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "sites": 56694,
+    "proteins": 4524
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "sites": 25577,
+    "proteins": 2837
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "sites": 24003,
+    "proteins": 3657
+   },
+   {
+    "species": "Oryza sativa",
+    "sites": 12976,
+    "proteins": 5752
+   }
+  ]
+ },
+ "verification_by_species": {
+  "source": "sites table of this release",
+  "rows": [
+   {
+    "species": "Homo sapiens",
+    "verification_class": "verified",
+    "sites": 244660
+   },
+   {
+    "species": "Homo sapiens",
+    "verification_class": "sequence_changed_fixable",
+    "sites": 2418
+   },
+   {
+    "species": "Homo sapiens",
+    "verification_class": "constant_offset",
+    "sites": 155
+   },
+   {
+    "species": "Oryza sativa",
+    "verification_class": "verified",
+    "sites": 12976
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "verification_class": "verified",
+    "sites": 25538
+   },
+   {
+    "species": "Plasmodium falciparum",
+    "verification_class": "constant_offset",
+    "sites": 39
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "verification_class": "verified",
+    "sites": 56690
+   },
+   {
+    "species": "Saccharomyces cerevisiae",
+    "verification_class": "sequence_changed_fixable",
+    "sites": 4
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "verification_class": "verified",
+    "sites": 22419
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "verification_class": "constant_offset",
+    "sites": 1556
+   },
+   {
+    "species": "Toxoplasma gondii",
+    "verification_class": "unexplained",
+    "sites": 28
+   }
+  ]
+ },
+ "position_integrity": {
+  "source": "position_integrity table of this release",
+  "rows": [
+   {
+    "source": "biogrid_human",
+    "class": "constant offset",
+    "records": 892,
+    "denominator": 49283,
+    "percent": 1.81
+   },
+   {
+    "source": "biogrid_human",
+    "class": "isoform",
+    "records": 1509,
+    "denominator": 49283,
+    "percent": 3.0619
+   },
+   {
+    "source": "biogrid_human",
+    "class": "sequence changed, fixable",
+    "records": 105,
+    "denominator": 49283,
+    "percent": 0.2131
+   },
+   {
+    "source": "biogrid_human",
+    "class": "sequence changed, not fixable",
+    "records": 3,
+    "denominator": 49283,
+    "percent": 0.0061
+   },
+   {
+    "source": "biogrid_human",
+    "class": "sequence not available",
+    "records": 555,
+    "denominator": 49283,
+    "percent": 1.1261
+   },
+   {
+    "source": "biogrid_human",
+    "class": "unexplained",
+    "records": 6565,
+    "denominator": 49283,
+    "percent": 13.321
+   },
+   {
+    "source": "biogrid_human",
+    "class": "verified",
+    "records": 39654,
+    "denominator": 49283,
+    "percent": 80.4618
+   },
+   {
+    "source": "biogrid_yeast",
+    "class": "constant offset",
+    "records": 3,
+    "denominator": 42907,
+    "percent": 0.007
+   },
+   {
+    "source": "biogrid_yeast",
+    "class": "sequence changed, fixable",
+    "records": 25,
+    "denominator": 42907,
+    "percent": 0.0583
+   },
+   {
+    "source": "biogrid_yeast",
+    "class": "sequence changed, not fixable",
+    "records": 3,
+    "denominator": 42907,
+    "percent": 0.007
+   },
+   {
+    "source": "biogrid_yeast",
+    "class": "sequence not available",
+    "records": 8,
+    "denominator": 42907,
+    "percent": 0.0186
+   },
+   {
+    "source": "biogrid_yeast",
+    "class": "verified",
+    "records": 42868,
+    "denominator": 42907,
+    "percent": 99.9091
+   },
+   {
+    "source": "pf build, derived tiers",
+    "class": "constant offset",
+    "records": 39,
+    "denominator": 29594,
+    "percent": 0.1318
+   },
+   {
+    "source": "pf build, derived tiers",
+    "class": "no UniProt entry",
+    "records": 4234,
+    "denominator": 29594,
+    "percent": 14.307
+   },
+   {
+    "source": "pf build, derived tiers",
+    "class": "not verified (species-build check)",
+    "records": 23,
+    "denominator": 29594,
+    "percent": 0.0777
+   },
+   {
+    "source": "pf build, derived tiers",
+    "class": "verified",
+    "records": 25298,
+    "denominator": 29594,
+    "percent": 85.4835
+   },
+   {
+    "source": "pf build, published tiers",
+    "class": "constant offset",
+    "records": 53,
+    "denominator": 26331,
+    "percent": 0.2013
+   },
+   {
+    "source": "pf build, published tiers",
+    "class": "no UniProt entry",
+    "records": 558,
+    "denominator": 26331,
+    "percent": 2.1192
+   },
+   {
+    "source": "pf build, published tiers",
+    "class": "not verified (species-build check)",
+    "records": 27,
+    "denominator": 26331,
+    "percent": 0.1025
+   },
+   {
+    "source": "pf build, published tiers",
+    "class": "verified",
+    "records": 25693,
+    "denominator": 26331,
+    "percent": 97.577
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "accession deleted",
+    "records": 4,
+    "denominator": 6719,
+    "percent": 0.0595
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "accession merged",
+    "records": 9,
+    "denominator": 6719,
+    "percent": 0.1339
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "constant offset",
+    "records": 4,
+    "denominator": 6719,
+    "percent": 0.0595
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "isoform",
+    "records": 1,
+    "denominator": 6719,
+    "percent": 0.0149
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "sequence changed, fixable",
+    "records": 172,
+    "denominator": 6719,
+    "percent": 2.5599
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "sequence changed, not fixable",
+    "records": 13,
+    "denominator": 6719,
+    "percent": 0.1935
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "sequence not available",
+    "records": 11,
+    "denominator": 6719,
+    "percent": 0.1637
+   },
+   {
+    "source": "pride_human, 6 added datasets",
+    "class": "verified",
+    "records": 6505,
+    "denominator": 6719,
+    "percent": 96.815
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "accession deleted",
+    "records": 5673,
+    "denominator": 998817,
+    "percent": 0.568
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "accession demerged",
+    "records": 15,
+    "denominator": 998817,
+    "percent": 0.0015
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "accession merged",
+    "records": 2714,
+    "denominator": 998817,
+    "percent": 0.2717
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "constant offset",
+    "records": 719,
+    "denominator": 998817,
+    "percent": 0.072
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "isoform",
+    "records": 170,
+    "denominator": 998817,
+    "percent": 0.017
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "sequence changed, fixable",
+    "records": 10436,
+    "denominator": 998817,
+    "percent": 1.0448
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "sequence changed, not fixable",
+    "records": 552,
+    "denominator": 998817,
+    "percent": 0.0553
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "sequence not available",
+    "records": 527,
+    "denominator": 998817,
+    "percent": 0.0528
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "unexplained",
+    "records": 257,
+    "denominator": 998817,
+    "percent": 0.0257
+   },
+   {
+    "source": "pride_human, all 63 datasets",
+    "class": "verified",
+    "records": 977754,
+    "denominator": 998817,
+    "percent": 97.8912
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "accession deleted",
+    "records": 5669,
+    "denominator": 992098,
+    "percent": 0.5714
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "accession demerged",
+    "records": 15,
+    "denominator": 992098,
+    "percent": 0.0015
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "accession merged",
+    "records": 2705,
+    "denominator": 992098,
+    "percent": 0.2727
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "constant offset",
+    "records": 715,
+    "denominator": 992098,
+    "percent": 0.0721
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "isoform",
+    "records": 169,
+    "denominator": 992098,
+    "percent": 0.017
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "sequence changed, fixable",
+    "records": 10264,
+    "denominator": 992098,
+    "percent": 1.0346
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "sequence changed, not fixable",
+    "records": 539,
+    "denominator": 992098,
+    "percent": 0.0543
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "sequence not available",
+    "records": 516,
+    "denominator": 992098,
+    "percent": 0.052
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "unexplained",
+    "records": 257,
+    "denominator": 992098,
+    "percent": 0.0259
+   },
+   {
+    "source": "pride_human, first 57 datasets",
+    "class": "verified",
+    "records": 971249,
+    "denominator": 992098,
+    "percent": 97.8985
+   },
+   {
+    "source": "pxd012174",
+    "class": "accession deleted",
+    "records": 1527,
+    "denominator": 119590,
+    "percent": 1.2769
+   },
+   {
+    "source": "pxd012174",
+    "class": "accession demerged",
+    "records": 9,
+    "denominator": 119590,
+    "percent": 0.0075
+   },
+   {
+    "source": "pxd012174",
+    "class": "accession merged",
+    "records": 2363,
+    "denominator": 119590,
+    "percent": 1.9759
+   },
+   {
+    "source": "pxd012174",
+    "class": "constant offset",
+    "records": 200,
+    "denominator": 119590,
+    "percent": 0.1672
+   },
+   {
+    "source": "pxd012174",
+    "class": "isoform",
+    "records": 313,
+    "denominator": 119590,
+    "percent": 0.2617
+   },
+   {
+    "source": "pxd012174",
+    "class": "sequence changed, fixable",
+    "records": 1497,
+    "denominator": 119590,
+    "percent": 1.2518
+   },
+   {
+    "source": "pxd012174",
+    "class": "sequence changed, not fixable",
+    "records": 129,
+    "denominator": 119590,
+    "percent": 0.1079
+   },
+   {
+    "source": "pxd012174",
+    "class": "unexplained",
+    "records": 86,
+    "denominator": 119590,
+    "percent": 0.0719
+   },
+   {
+    "source": "pxd012174",
+    "class": "verified",
+    "records": 113466,
+    "denominator": 119590,
+    "percent": 94.8792
+   },
+   {
+    "source": "rice build, derived tiers",
+    "class": "constant offset",
+    "records": 1,
+    "denominator": 14259,
+    "percent": 0.007
+   },
+   {
+    "source": "rice build, derived tiers",
+    "class": "no UniProt entry",
+    "records": 1218,
+    "denominator": 14259,
+    "percent": 8.542
+   },
+   {
+    "source": "rice build, derived tiers",
+    "class": "not verified (species-build check)",
+    "records": 86,
+    "denominator": 14259,
+    "percent": 0.6031
+   },
+   {
+    "source": "rice build, derived tiers",
+    "class": "verified",
+    "records": 12954,
+    "denominator": 14259,
+    "percent": 90.8479
+   },
+   {
+    "source": "rice build, published tiers",
+    "class": "no UniProt entry",
+    "records": 1225,
+    "denominator": 15565,
+    "percent": 7.8702
+   },
+   {
+    "source": "rice build, published tiers",
+    "class": "not verified (species-build check)",
+    "records": 98,
+    "denominator": 15565,
+    "percent": 0.6296
+   },
+   {
+    "source": "rice build, published tiers",
+    "class": "verified",
+    "records": 14242,
+    "denominator": 15565,
+    "percent": 91.5002
+   },
+   {
+    "source": "tg build, published tiers",
+    "class": "constant offset",
+    "records": 1556,
+    "denominator": 24172,
+    "percent": 6.4372
+   },
+   {
+    "source": "tg build, published tiers",
+    "class": "no UniProt entry",
+    "records": 46,
+    "denominator": 24172,
+    "percent": 0.1903
+   },
+   {
+    "source": "tg build, published tiers",
+    "class": "not verified (species-build check)",
+    "records": 123,
+    "denominator": 24172,
+    "percent": 0.5089
+   },
+   {
+    "source": "tg build, published tiers",
+    "class": "unexplained",
+    "records": 28,
+    "denominator": 24172,
+    "percent": 0.1158
+   },
+   {
+    "source": "tg build, published tiers",
+    "class": "verified",
+    "records": 22419,
+    "denominator": 24172,
+    "percent": 92.7478
+   },
+   {
+    "source": "yeast build, yeast_all",
+    "class": "sequence changed, fixable",
+    "records": 4,
+    "denominator": 56694,
+    "percent": 0.0071
+   },
+   {
+    "source": "yeast build, yeast_all",
+    "class": "verified",
+    "records": 56690,
+    "denominator": 56694,
+    "percent": 99.9929
+   },
+   {
+    "source": "yeast build, yeast_single",
+    "class": "sequence changed, fixable",
+    "records": 4,
+    "denominator": 50310,
+    "percent": 0.008
+   },
+   {
+    "source": "yeast build, yeast_single",
+    "class": "verified",
+    "records": 50306,
+    "denominator": 50310,
+    "percent": 99.992
+   }
+  ]
+ },
+ "label_confidence": {
+  "source": "contrasts table of the H1/H2 analysis (Gold minus Bronze, model a, primary variant, 95% interval of the protein-cluster bootstrap)",
+  "rows": [
+   {
+    "species": "yeast",
+    "estimate": 0.1012509820373461,
+    "lo95": 0.0713730387828333,
+    "hi95": 0.1172280614664595,
+    "decision": "meaningful positive",
+    "p_holm": null
+   },
+   {
+    "species": "tg",
+    "estimate": 0.0654508356925104,
+    "lo95": 0.043409020534552,
+    "hi95": 0.0877290402449652,
+    "decision": "meaningful positive",
+    "p_holm": 0.003
+   },
+   {
+    "species": "rice",
+    "estimate": 0.1388376928384481,
+    "lo95": 0.0928140837108781,
+    "hi95": 0.1819066412624119,
+    "decision": "meaningful positive",
+    "p_holm": 0.003
+   },
+   {
+    "species": "pf",
+    "estimate": 0.0870915988691041,
+    "lo95": 0.0624575810279487,
+    "hi95": 0.1133087654551424,
+    "decision": "meaningful positive",
+    "p_holm": 0.003
+   }
+  ]
+ },
+ "tool_retest": {
+  "source": "tool re-test results (AUPRC difference to the reference model; S and T; localisation probability at least 0.75; 95% interval of the protein-cluster bootstrap)",
+  "rows": [
+   {
+    "tool": "MusiteDeep",
+    "pool": "63 data sets",
+    "tool_auprc": 0.7927965848717028,
+    "baseline_auprc": 0.7914748034619145,
+    "difference": 0.0013217814097882,
+    "lo95": -0.0027930342440853,
+    "hi95": 0.0052219050972826,
+    "positives": null
+   },
+   {
+    "tool": "PTMGPT2",
+    "pool": "63 data sets",
+    "tool_auprc": 0.6121407530305698,
+    "baseline_auprc": 0.7901786715949898,
+    "difference": -0.17803791856442,
+    "lo95": -0.1867291724270712,
+    "hi95": -0.1705574630079228,
+    "positives": null
+   },
+   {
+    "tool": "LMPhosSite",
+    "pool": "63 data sets",
+    "tool_auprc": 0.8134445762035613,
+    "baseline_auprc": 0.7781986943927072,
+    "difference": 0.0352458818108541,
+    "lo95": 0.0308663636530859,
+    "hi95": 0.0391024895364448,
+    "positives": null
+   },
+   {
+    "tool": "CLASPP",
+    "pool": "63 data sets",
+    "tool_auprc": 0.3023911630980559,
+    "baseline_auprc": 0.743159879033645,
+    "difference": -0.4407687159355891,
+    "lo95": -0.4512119027146458,
+    "hi95": -0.4279822282558567,
+    "positives": null
+   },
+   {
+    "tool": "MusiteDeep",
+    "pool": "42 data sets",
+    "tool_auprc": 0.824712161733773,
+    "baseline_auprc": 0.8234864878927052,
+    "difference": 0.0012256738410678,
+    "lo95": -0.0025354317704914,
+    "hi95": 0.0046692924218446,
+    "positives": 153557
+   },
+   {
+    "tool": "PTMGPT2",
+    "pool": "42 data sets",
+    "tool_auprc": 0.6679014074685322,
+    "baseline_auprc": 0.8233608415050943,
+    "difference": -0.1554594340365621,
+    "lo95": -0.1634951537762177,
+    "hi95": -0.1482228156834242,
+    "positives": 152816
+   },
+   {
+    "tool": "LMPhosSite",
+    "pool": "42 data sets",
+    "tool_auprc": 0.8436539506939502,
+    "baseline_auprc": 0.8168535919578805,
+    "difference": 0.0268003587360696,
+    "lo95": 0.0228955112446013,
+    "hi95": 0.0302200375151331,
+    "positives": 141095
+   },
+   {
+    "tool": "CLASPP",
+    "pool": "42 data sets",
+    "tool_auprc": 0.3719436495996749,
+    "baseline_auprc": 0.7875091059118132,
+    "difference": -0.4155654563121384,
+    "lo95": -0.4256993692427462,
+    "hi95": -0.4030162149161644,
+    "positives": 97056
+   }
+  ]
+ },
+ "checker_acceptance": {
+  "source": "planted-error test of the site checker (without sequence history, as on the web site)",
+  "rows": [
+   {
+    "mode": "without_history",
+    "list": "clean",
+    "variant": "context",
+    "stratum": "all",
+    "n": 2500,
+    "classified_correctly": 2500,
+    "share_correct": 1.0,
+    "ci95_lo": 0.9985,
+    "ci95_hi": 1.0,
+    "flagged": 0,
+    "share_flagged": 0.0,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "clean",
+    "variant": "residue_only",
+    "stratum": "all",
+    "n": 2500,
+    "classified_correctly": 2500,
+    "share_correct": 1.0,
+    "ci95_lo": 0.9985,
+    "ci95_hi": 1.0,
+    "flagged": 0,
+    "share_flagged": 0.0,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "isoform",
+    "variant": "context",
+    "stratum": "all",
+    "n": 500,
+    "classified_correctly": 500,
+    "share_correct": 1.0,
+    "ci95_lo": 0.9924,
+    "ci95_hi": 1.0,
+    "flagged": 500,
+    "share_flagged": 1.0,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "offset",
+    "variant": "context",
+    "stratum": "all",
+    "n": 2000,
+    "classified_correctly": 1995,
+    "share_correct": 0.9975,
+    "ci95_lo": 0.9942,
+    "ci95_hi": 0.9989,
+    "flagged": 2000,
+    "share_flagged": 1.0,
+    "fixed_at_true_position_any_class": 1995,
+    "share_fixed_any_class": 0.9975
+   },
+   {
+    "mode": "without_history",
+    "list": "offset",
+    "variant": "residue_only",
+    "stratum": "all",
+    "n": 1000,
+    "classified_correctly": 0,
+    "share_correct": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0038,
+    "flagged": 909,
+    "share_flagged": 0.909,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "sequence_changed",
+    "variant": "context",
+    "stratum": "all",
+    "n": 1000,
+    "classified_correctly": 0,
+    "share_correct": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0038,
+    "flagged": 1000,
+    "share_flagged": 1.0,
+    "fixed_at_true_position_any_class": 947,
+    "share_fixed_any_class": 0.947
+   },
+   {
+    "mode": "without_history",
+    "list": "sequence_changed",
+    "variant": "residue_only",
+    "stratum": "all",
+    "n": 334,
+    "classified_correctly": 0,
+    "share_correct": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0114,
+    "flagged": 308,
+    "share_flagged": 0.9222,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "wrong_letter",
+    "variant": "context",
+    "stratum": "all",
+    "n": 1000,
+    "classified_correctly": 1000,
+    "share_correct": 1.0,
+    "ci95_lo": 0.9962,
+    "ci95_hi": 1.0,
+    "flagged": 1000,
+    "share_flagged": 1.0,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   },
+   {
+    "mode": "without_history",
+    "list": "wrong_letter",
+    "variant": "residue_only",
+    "stratum": "all",
+    "n": 500,
+    "classified_correctly": 500,
+    "share_correct": 1.0,
+    "ci95_lo": 0.9924,
+    "ci95_hi": 1.0,
+    "flagged": 500,
+    "share_flagged": 1.0,
+    "fixed_at_true_position_any_class": 0,
+    "share_fixed_any_class": 0.0
+   }
+  ]
+ }
+}
